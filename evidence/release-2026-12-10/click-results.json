@@ -1,0 +1,22 @@
+[
+  {
+    "path": "homepage mobile menu \u2192 hub \u2192 hero CTA \u2192 official benefits",
+    "url": "https://www.alvernia.edu/admissions-aid/office-student-financial-services/veterans-benefits",
+    "JosephBerardi": true,
+    "phoneVerified": true
+  },
+  {
+    "path": "exploring step 2 \u2192 official transfer",
+    "url": "https://www.alvernia.edu/admissions-aid/transfer-students/undergraduate-transfer-returning-students",
+    "JST": true
+  },
+  {
+    "path": "center discrepancy disclosure \u2192 official center",
+    "url": "https://www.alvernia.edu/student-experience/veterans-center",
+    "BretKrotee": true
+  },
+  {
+    "path": "hub return link \u2192 original explorer",
+    "url": "http://127.0.0.1:8136/index.html"
+  }
+]

@@ -1,0 +1,41 @@
+[
+  {
+    "key": "ArrowRight",
+    "focus": "tab-student",
+    "selected": "tab-student",
+    "outline": "solid"
+  },
+  {
+    "key": "ArrowRight",
+    "focus": "tab-community",
+    "selected": "tab-community",
+    "outline": "solid"
+  },
+  {
+    "key": "ArrowRight",
+    "focus": "tab-exploring",
+    "selected": "tab-exploring",
+    "outline": "solid"
+  },
+  {
+    "key": "ArrowLeft",
+    "focus": "tab-community",
+    "selected": "tab-community",
+    "outline": "solid"
+  },
+  {
+    "key": "Home",
+    "focus": "tab-exploring",
+    "selected": "tab-exploring",
+    "outline": "solid"
+  },
+  {
+    "key": "End",
+    "focus": "tab-community",
+    "selected": "tab-community",
+    "outline": "solid"
+  },
+  {
+    "Tab": "panel-community"
+  }
+]

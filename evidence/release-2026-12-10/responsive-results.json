@@ -1,0 +1,206 @@
+[
+  {
+    "width": 320,
+    "scroll": 320,
+    "active": "tab-exploring",
+    "visible": [
+      {
+        "id": "panel-exploring",
+        "steps": 3,
+        "headings": [
+          "Find the right person.",
+          "Understand your options.",
+          "Make a connection."
+        ]
+      }
+    ],
+    "bad": 0
+  },
+  {
+    "width": 320,
+    "scroll": 320,
+    "active": "tab-student",
+    "visible": [
+      {
+        "id": "panel-student",
+        "steps": 3,
+        "headings": [
+          "Check your certification steps.",
+          "Talk before changing courses.",
+          "Find your place on campus."
+        ]
+      }
+    ],
+    "bad": 0
+  },
+  {
+    "width": 320,
+    "scroll": 320,
+    "active": "tab-community",
+    "visible": [
+      {
+        "id": "panel-community",
+        "steps": 3,
+        "headings": [
+          "Get to know the center.",
+          "Meet your campus connection.",
+          "Ask how to participate."
+        ]
+      }
+    ],
+    "bad": 0
+  },
+  {
+    "width": 390,
+    "scroll": 390,
+    "active": "tab-exploring",
+    "visible": [
+      {
+        "id": "panel-exploring",
+        "steps": 3,
+        "headings": [
+          "Find the right person.",
+          "Understand your options.",
+          "Make a connection."
+        ]
+      }
+    ],
+    "bad": 0
+  },
+  {
+    "width": 390,
+    "scroll": 390,
+    "active": "tab-student",
+    "visible": [
+      {
+        "id": "panel-student",
+        "steps": 3,
+        "headings": [
+          "Check your certification steps.",
+          "Talk before changing courses.",
+          "Find your place on campus."
+        ]
+      }
+    ],
+    "bad": 0
+  },
+  {
+    "width": 390,
+    "scroll": 390,
+    "active": "tab-community",
+    "visible": [
+      {
+        "id": "panel-community",
+        "steps": 3,
+        "headings": [
+          "Get to know the center.",
+          "Meet your campus connection.",
+          "Ask how to participate."
+        ]
+      }
+    ],
+    "bad": 0
+  },
+  {
+    "width": 768,
+    "scroll": 768,
+    "active": "tab-exploring",
+    "visible": [
+      {
+        "id": "panel-exploring",
+        "steps": 3,
+        "headings": [
+          "Find the right person.",
+          "Understand your options.",
+          "Make a connection."
+        ]
+      }
+    ],
+    "bad": 0
+  },
+  {
+    "width": 768,
+    "scroll": 768,
+    "active": "tab-student",
+    "visible": [
+      {
+        "id": "panel-student",
+        "steps": 3,
+        "headings": [
+          "Check your certification steps.",
+          "Talk before changing courses.",
+          "Find your place on campus."
+        ]
+      }
+    ],
+    "bad": 0
+  },
+  {
+    "width": 768,
+    "scroll": 768,
+    "active": "tab-community",
+    "visible": [
+      {
+        "id": "panel-community",
+        "steps": 3,
+        "headings": [
+          "Get to know the center.",
+          "Meet your campus connection.",
+          "Ask how to participate."
+        ]
+      }
+    ],
+    "bad": 0
+  },
+  {
+    "width": 1440,
+    "scroll": 1440,
+    "active": "tab-exploring",
+    "visible": [
+      {
+        "id": "panel-exploring",
+        "steps": 3,
+        "headings": [
+          "Find the right person.",
+          "Understand your options.",
+          "Make a connection."
+        ]
+      }
+    ],
+    "bad": 0
+  },
+  {
+    "width": 1440,
+    "scroll": 1440,
+    "active": "tab-student",
+    "visible": [
+      {
+        "id": "panel-student",
+        "steps": 3,
+        "headings": [
+          "Check your certification steps.",
+          "Talk before changing courses.",
+          "Find your place on campus."
+        ]
+      }
+    ],
+    "bad": 0
+  },
+  {
+    "width": 1440,
+    "scroll": 1440,
+    "active": "tab-community",
+    "visible": [
+      {
+        "id": "panel-community",
+        "steps": 3,
+        "headings": [
+          "Get to know the center.",
+          "Meet your campus connection.",
+          "Ask how to participate."
+        ]
+      }
+    ],
+    "bad": 0
+  }
+]

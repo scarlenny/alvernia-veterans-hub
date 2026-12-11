@@ -1,0 +1,14 @@
+{
+  "errors": [],
+  "failed": [],
+  "images": [
+    {
+      "src": "assets/logo.svg",
+      "ok": true
+    },
+    {
+      "src": "assets/veterans-center.jpg",
+      "ok": true
+    }
+  ]
+}

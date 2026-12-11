@@ -1,0 +1,82 @@
+{
+  "protected_files": {
+    "index.html": "ee6df61b8a7e6ed6d8a65accb18114876e117ac9b263e09a5735a6a2ddd120d5",
+    "app.js": "098c111cda5a1c94edd63cb48e6e19e996257990c180b7f5613f72f79dccd4c8",
+    "map.js": "1a5781aefd1c14eb04062897e2f42206916c4a7443177b137df44cff102d92a8",
+    "core.js": "21a32a0177b2560bd2133187a44c2400b88cc2ec696615df828d8e775f8d3ae8",
+    "data.js": "f2b4ef368c677df4fba6d737b15ad2b9f594ab5428db5c10198208e1e471ccb7",
+    "config.js": "5ca34ffbf0ca508aca2ce979b59a89a3abe35ec2325c32752f9428847e0219d3",
+    "style.css": "c780434ef480188172f7382ac118af8c8b693b15742ebe97d52d016f82268428",
+    "test-core.js": "147ec9bc0e12c6b0091ac2b87b9cd56b38ba15f8be621656853358df21a39086"
+  },
+  "local_links": [
+    "assets/logo.svg",
+    "veterans.css",
+    "veterans.js",
+    "#main",
+    "index.html",
+    "assets/logo.svg",
+    "#starting",
+    "#center-contact",
+    "index.html",
+    "assets/veterans-center.jpg",
+    "#benefits-contact",
+    "#panel-exploring",
+    "#panel-student",
+    "#panel-community",
+    "#benefits-contact",
+    "https://www.alvernia.edu/admissions-aid/transfer-students/undergraduate-transfer-returning-students",
+    "https://www.alvernia.edu/student-experience/veterans-center",
+    "https://www.alvernia.edu/admissions-aid/office-student-financial-services/veterans-benefits",
+    "#benefits-contact",
+    "#center-contact",
+    "https://www.alvernia.edu/student-experience/veterans-center",
+    "#center-contact",
+    "https://www.alvernia.edu/student-experience/veterans-center",
+    "mailto:joseph.berardi@alvernia.edu",
+    "tel:+16107901982",
+    "mailto:sfs@alvernia.edu",
+    "tel:+16107968201",
+    "https://www.alvernia.edu/admissions-aid/office-student-financial-services/veterans-benefits",
+    "tel:+16106853425",
+    "mailto:bret.krotee@alvernia.edu",
+    "mailto:veterans.center@alvernia.edu",
+    "https://www.alvernia.edu/student-experience/veterans-center",
+    "SOURCES.md",
+    "index.html"
+  ],
+  "official_sources": {
+    "benefits": {
+      "url": "https://www.alvernia.edu/admissions-aid/office-student-financial-services/veterans-benefits",
+      "status": 200,
+      "raw_matches": {
+        "Joseph Berardi": true,
+        "joseph.berardi@alvernia.edu": true,
+        "610-790-1982": true,
+        "sfs@alvernia.edu": true,
+        "610-796-8201": true
+      },
+      "Deb_Geiger_in_raw": false
+    },
+    "center": {
+      "url": "https://www.alvernia.edu/student-experience/veterans-center",
+      "status": 200,
+      "raw_matches": {
+        "Bret Krotee": true,
+        "bret.krotee@alvernia.edu": true,
+        "veterans.center@alvernia.edu": true,
+        "Room 106": true
+      },
+      "Deb_Geiger_in_raw": false
+    },
+    "transfer": {
+      "url": "https://www.alvernia.edu/admissions-aid/transfer-students/undergraduate-transfer-returning-students",
+      "status": 200,
+      "raw_matches": {
+        "Joint Service Transcript": true,
+        "James Maltby": true
+      },
+      "Deb_Geiger_in_raw": false
+    }
+  }
+}

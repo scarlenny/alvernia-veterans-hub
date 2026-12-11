@@ -1,0 +1,50 @@
+[
+  {
+    "id": "",
+    "tag": "A",
+    "text": "Skip to content",
+    "outline": "solid"
+  },
+  {
+    "id": "",
+    "tag": "A",
+    "text": "",
+    "outline": "solid"
+  },
+  {
+    "id": "",
+    "tag": "A",
+    "text": "Benefits & credit",
+    "outline": "solid"
+  },
+  {
+    "id": "",
+    "tag": "A",
+    "text": "Veterans Center",
+    "outline": "solid"
+  },
+  {
+    "id": "",
+    "tag": "A",
+    "text": "Campus explorer \u2197",
+    "outline": "solid"
+  },
+  {
+    "id": "",
+    "tag": "A",
+    "text": "Find my benefits contact \u2197",
+    "outline": "solid"
+  },
+  {
+    "id": "tab-exploring",
+    "tag": "A",
+    "text": "I\u2019m exploring Alvernia",
+    "outline": "solid"
+  },
+  {
+    "id": "panel-exploring",
+    "tag": "SECTION",
+    "text": "I\u2019m exploring AlverniaGet orientedFind the right person.Begin with the campus ce",
+    "outline": "solid"
+  }
+]

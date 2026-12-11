@@ -1,0 +1,12 @@
+{
+  "width": 390,
+  "scroll": 390,
+  "panels": 3,
+  "steps": 9,
+  "noscript": "JavaScript is off. All three starting-point guides and their official links are available below.",
+  "links": [
+    "#panel-exploring",
+    "#panel-student",
+    "#panel-community"
+  ]
+}
